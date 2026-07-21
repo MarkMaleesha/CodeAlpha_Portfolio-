@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://maleeshananayakkara.github.io/sitemap.xml
